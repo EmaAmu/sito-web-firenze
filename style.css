@@ -1,0 +1,122 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgba(227, 204, 0, 0.667);
+    color: rgb(0, 0, 0);
+    line-height: 2.0;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px;
+}
+p{
+    text-align: center;
+}
+p1{
+  position: fixed;
+  top: 0;       
+  left: 0;      
+  width: 100%; 
+}
+h1{
+    color:rgb(207, 7, 0);
+    text-align: center;
+    background-color:rgba(227, 204, 0, 0.667);
+    padding: 20px;
+}
+h2{
+     color:black;
+    text-align: center;
+    background-color:rgba(227, 204, 0, 0.667);
+    padding: 20px;  
+}
+h3{
+color: #cd0a0abc;
+text-align:center;
+}
+hr{
+    border-top: 2px,solid ;
+    border: none;
+    color: black;
+}
+img{
+    max-width: 100%;
+    border: 10px solid #c4a808a5;
+    border-radius: 8px;
+    margin: 10px 0;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+table{
+border-collapse: collapse ;
+width:100%;
+background-color: rgb(239, 245, 220);
+}
+th, td{
+    border: 2px solid #000000;
+    padding: 8px;                              
+    text-align: left;
+}
+th{
+    color:rgb(207, 7, 0);
+    background-color: rgba(227, 219, 0, 0.536);
+}
+caption {
+    font-style: italic;
+    margin-bottom: 16px;
+}
+.menu {
+    background-color: #f2c230;
+    text-align: center;
+    padding: 10px;
+}
+#piede {
+    text-align: center;
+    font-size: 14px;
+    color: #777777;
+}
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+fieldset {
+    border: 2px solid #e90808;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+legend {
+    color: #1f3a68;
+    font-weight: bold;
+    padding: 0 8px;
+}
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+.opzione {
+    font-weight: normal;
+    margin-top: 4px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;                     
+}
+input[type="radio"], input[type="checkbox"] {
+    width: auto;
+}
+button {
+    background-color: #ffe600f7;
+    color: #000000;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}

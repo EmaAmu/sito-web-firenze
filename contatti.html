@@ -1,0 +1,75 @@
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Visita Firenze-Prenota una visita guidata per la città</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Prenota una visita guidata</h1>
+  <p1 class="menu">
+        <a href="index.html">Home</a> |
+        <a href="pagina2.html">I migliori ristoranti</a> |
+        <a href="contatti.html">Contatti per una visita guidata</a> |
+        <a href="conferma.html">Conferma richiesta ricevuta</a>
+    </p1>
+    <hr>
+    <p>Compila il modulo per prenotare una visita guidata. I campi con l'asterisco (*) sono obbligatori.</p>
+    <form action="conferma.html" method="get">
+<fieldset>
+<legend>I tuoi dati</legend>
+            <label for="nome">Nome *</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="cognome">Cognome *</label>
+            <input type="text" id="cognome" name="cognome" required>
+
+            
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="nome@esempio.it" required>
+
+            
+            <label for="telefono">Telefono</label>
+            <input type="tel" id="telefono" name="telefono">
+        </fieldset>
+
+        <fieldset>
+            <legend>La visita</legend>
+
+            
+            <label for="luogo">Scegli cosa visitare *</label>
+            <select id="luogo" name="luogo" required>
+                <option value="">-- scegli --</option>
+                <option value="Basilica">Basilica di Santa Maria Novella</option>
+                <option value="Galleria">Galleria degli Uffizi</option>
+                <option value="Palazzo">Palazzo vecchio</option>
+                <option value="Ponte">Ponte vecchio</option>
+            </select>
+            <label for="data">Data *</label>
+            <input type="date" id="data" name="data" required>
+
+            
+            <label for="persone">Numero di persone *</label>
+            <input type="number" id="persone" name="persone" min="1" max="15" value="1" required>
+            <p>Lingua della guida *</p>
+            <label class="opzione"><input type="radio" name="lingua" value="it" checked> Italiano</label>
+            <label class="opzione"><input type="radio" name="lingua" value="en"> Inglese</label>
+
+            
+            <p>Servizi aggiuntivi</p>
+            <label class="opzione"><input type="checkbox" name="audioguida" value="si"> Visita guidata</label>
+            <label class="opzione"><input type="checkbox" name="accessibile" value="si">Guida per bambini</label>
+            <label class="opzione"><input type="checkbox" name="accessibile" value="si">Audioguida</label>
+        </fieldset>
+
+        <label for="note">Note o richieste particolari</label>
+        <textarea id="note" name="note" rows="4"></textarea>
+
+        <button type="submit">Invia la richiesta</button>
+        <button type="reset">Cancella</button>
+
+    </form>
+     <hr>
+<p><a href="index.html">Torna alla Home</a></p>
+
+</body>
+</html>
